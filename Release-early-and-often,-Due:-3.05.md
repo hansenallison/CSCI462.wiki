@@ -1,0 +1,1 @@
+Blog reflections on readings
