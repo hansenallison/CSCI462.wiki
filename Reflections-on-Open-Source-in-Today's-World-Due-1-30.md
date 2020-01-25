@@ -1,0 +1,2 @@
+Explore http://opensource.com/
+Read at least two medium length articles from the site and blog about what you learned and your response to the articles. Compare and contrast the articles if appropriate.
