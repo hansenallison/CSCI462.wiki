@@ -1,0 +1,1 @@
+Blog about attending the meeting you chose on 20 February
