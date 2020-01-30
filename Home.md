@@ -1,4 +1,4 @@
-Welcome to my CSCI462 wiki!
+Welcome to my CSCI462 class wiki!
 
 Please see the pages on the side for blog posts for class and notes. 
 
