@@ -1,1 +1,1 @@
-Welcome to the CSCI462 wiki!
+Welcome to my CSCI462 wiki!
