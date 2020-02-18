@@ -50,6 +50,13 @@ how diff -u works for making patches
 
 dev null empty file 
 
+## 2.18.20
 
+solid: 
+single responsibility principle
+open/closed principle
+liskov substitution principle
+interface segregation principle 
+dependency inversion principle - avoid having high level things dependent on low level things 
 
  
