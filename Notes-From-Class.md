@@ -59,4 +59,12 @@ liskov substitution principle
 interface segregation principle 
 dependency inversion principle - avoid having high level things dependent on low level things 
 
+## post midterm 
+
+## 03.05.20 
+
+4 types of documentation 
+principles of good documentation 
+
+
  
