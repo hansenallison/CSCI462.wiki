@@ -66,5 +66,9 @@ dependency inversion principle - avoid having high level things dependent on low
 4 types of documentation 
 principles of good documentation 
 
+## 3.24.20 
 
- 
+CRUD 
+relational databases
+* normalization 
+keys 
